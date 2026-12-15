@@ -1,146 +1,16 @@
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=180&color=0:0f172a,100:2563eb&text=Burak&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
-
-# 👋 Hi, I'm Burak
-
-### Software Developer
-
-Building reliable web applications with JavaScript, TypeScript and Python.
-
 <p align="center">
-  <a href="https://github.com/SpanyDev">
-    <img src="https://img.shields.io/github/followers/SpanyDev?style=for-the-badge&color=2563eb&labelColor=0f172a" />
-  </a>
-
-  <img src="https://komarev.com/ghpvc/?username=SpanyDev&style=for-the-badge&color=2563eb&label=PROFILE+VIEWS"/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/header.svg"><img width="100%" alt="BURAK · Discord Bot &amp; Web Developer · Türkiye" src="./cards/light/header.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/about.svg"><img width="100%" alt="About Burak · Build Axify for Node.js canvas cards · Explore Python and software architecture · Build web apps with JavaScript and TypeScript" src="./cards/light/about.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/stack.svg"><img width="100%" alt="JavaScript, TypeScript, Node.js, Discord, React, Next.js, Tailwind CSS, Express, Python, MongoDB, PostgreSQL, Docker, Git, GitHub, npm, HTML5" src="./cards/light/stack.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/stats.svg"><img width="49%" alt="Commits 14, PRs 0, Issues 0, Stars 0, Repos 2" src="./cards/light/stats.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/languages.svg"><img width="49%" alt="JavaScript 100%" src="./cards/light/languages.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/activity.svg"><img width="100%" alt="15 contributions · Current streak 1 · Longest 1" src="./cards/light/activity.svg"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/projects.svg"><img width="100%" alt="Selected projects" src="./cards/light/projects.svg"></picture>
+<a href="https://github.com/SpanyDev/axify"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/repo-axify.svg"><img width="49%" alt="axify · PNG cards for Node.js" src="./cards/light/repo-axify.svg"></picture></a>
+<a href="https://github.com/SpanyDev/SpanyDev"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/repo-SpanyDev.svg"><img width="49%" alt="SpanyDev · Animated GitHub profile" src="./cards/light/repo-SpanyDev.svg"></picture></a>
+<a href="https://github.com/SpanyDev"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/link-GitHub.svg"><img width="23%" alt="GitHub" src="./cards/light/link-GitHub.svg"></picture></a>
+<a href="mailto:spanyries@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/link-Email.svg"><img width="23%" alt="Email" src="./cards/light/link-Email.svg"></picture></a>
+<a href="https://github.com/SpanyDev/axify#install"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/link-Axify.svg"><img width="23%" alt="Axify" src="./cards/light/link-Axify.svg"></picture></a>
+<a href="https://github.com/SpanyDev?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/link-Repos.svg"><img width="23%" alt="Repos" src="./cards/light/link-Repos.svg"></picture></a>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/footer.svg"><img width="100%" alt="git push origin main · Everything up-to-date" src="./cards/light/footer.svg"></picture>
 </p>
-
-</div>
-
----
-
-# 🚀 About Me
-
-- 💻 Software Developer from Türkiye
-- ⚙️ Interested in Backend Development
-- 🌐 Building Full Stack Web Applications
-- 🐍 Learning Python & Software Architecture
-- 📚 Always improving my problem-solving skills
-
----
-
-# 🛠 Tech Stack
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=js,ts,react,nextjs,nodejs,express,mongodb,postgres,python,docker,git,github,vscode&theme=dark" />
-
-</div>
-
----
-
-# 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=SpanyDev&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SpanyDev&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000"/>
-
-</div>
-
----
-
-# 🔥 Contribution Streak
-
-<div align="center">
-
-<img width="70%" src="https://github-readme-streak-stats.herokuapp.com/?user=SpanyDev&theme=tokyonight&hide_border=true&background=00000000"/>
-
-</div>
-
----
-
-# 📈 Activity Graph
-
-<div align="center">
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=SpanyDev&theme=tokyo-night&hide_border=true&area=true"/>
-
-</div>
-
----
-
-# ⭐ Featured Projects
-
-| Project | Description |
-|----------|-------------|
-
----
-
-# 💻 About My Development
-
-```ts
-const burak = {
-    languages: [
-        "JavaScript",
-        "TypeScript",
-        "Python"
-    ],
-
-    frontend: [
-        "React",
-        "Next.js",
-        "Tailwind CSS"
-    ],
-
-    backend: [
-        "Node.js",
-        "Express"
-    ],
-
-    databases: [
-        "MongoDB",
-        "PostgreSQL"
-    ],
-
-    tools: [
-        "Git",
-        "Docker",
-        "VS Code"
-    ],
-
-    currentlyLearning: [
-        "System Design",
-        "Cloud",
-        "Software Architecture"
-    ]
-}
-```
-
----
-
-# 📫 Contact
-
-<div align="center">
-
-<a href="https://github.com/SpanyDev">
-<img src="https://skillicons.dev/icons?i=github" />
-</a>
-
-<a href="mailto:spanyries@gmail.com">
-<img src="https://skillicons.dev/icons?i=gmail" />
-</a>
-
-</div>
-
----
-
-<div align="center">
-
-> *"First, solve the problem. Then, write the code."*
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:2563eb,100:0f172a"/>
-
-</div>
