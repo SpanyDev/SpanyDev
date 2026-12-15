@@ -30,7 +30,7 @@ for(const mode of ['dark','light']){
    Actions:'M2 2H12V12H2ZM6 5L9 7L6 9ZM7 12V18H13M13 14H22V22H13ZM15 18L17 20L20 16'
  }
  const icon=(slug,x,y,size)=>strokes[slug]?`<path transform="translate(${x} ${y}) scale(${size/24})" fill="none" stroke="${accent}" stroke-width="1.7" stroke-linejoin="round" d="${strokes[slug]}"/>`:`<path transform="translate(${x} ${y}) scale(${size/24})" fill="${accent}" d="${icons['si'+slug].path}"/>`
- const out='cards/'+mode
+ const out='cards/violet/'+mode
  fs.mkdirSync(out,{recursive:true})
  let md='',html=''
  async function card(id,h,body,alt,width=100,url=''){
@@ -54,7 +54,7 @@ g.noise{animation-name:noise;opacity:0}@keyframes noise{0%,5%{opacity:.85}10%,10
 <rect x="1" y="1" width="${w-2}" height="${h-2}" rx="26" fill="${bg}" stroke="${line}" stroke-width="2"/>
 ${body}</svg>`
    fs.writeFileSync(out+'/'+id+'.svg',svg)
-   const picture=`<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/dark/${id}.svg"><img width="${width}%" alt="${esc(alt)}" src="./cards/light/${id}.svg"></picture>`
+   const picture=`<picture><source media="(prefers-color-scheme: dark)" srcset="./cards/violet/dark/${id}.svg"><img width="${width}%" alt="${esc(alt)}" src="./cards/violet/light/${id}.svg"></picture>`
    md+=(url?`<a href="${esc(url)}">${picture}</a>`:picture)+'\n'
    html+=`<img width="${width}%" src="${out}/${id}.svg"> `
  }
