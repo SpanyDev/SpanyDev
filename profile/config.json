@@ -1,0 +1,78 @@
+{
+  "name": "BURAK",
+  "login": "SpanyDev",
+  "role": "Discord Bot & Web Developer",
+  "location": "Türkiye",
+  "log": [
+    [
+      "2026-08-22",
+      "Build Axify for Node.js canvas cards"
+    ],
+    [
+      "2026-06-27",
+      "Explore Python and software architecture"
+    ],
+    [
+      "2026-06-27",
+      "Build web apps with JavaScript and TypeScript"
+    ]
+  ],
+  "stack": [
+    "JavaScript",
+    "TypeScript",
+    "Node.js",
+    "Discord",
+    "React",
+    "Next.js",
+    "Tailwind CSS",
+    "Express",
+    "Python",
+    "MongoDB",
+    "PostgreSQL",
+    "Docker",
+    "Git",
+    "GitHub",
+    "npm",
+    "HTML5"
+  ],
+  "projects": [
+    [
+      "axify",
+      "PNG cards for Node.js",
+      "Welcome images, console logs and update alerts.",
+      "JavaScript",
+      "Canvas",
+      "npm"
+    ],
+    [
+      "SpanyDev",
+      "Animated GitHub profile",
+      "Daily stats and pixel art drawn with SVG.",
+      "JavaScript",
+      "SVG",
+      "Actions"
+    ]
+  ],
+  "links": [
+    [
+      "GitHub",
+      "Github",
+      "https://github.com/SpanyDev"
+    ],
+    [
+      "Email",
+      "Gmail",
+      "mailto:spanyries@gmail.com"
+    ],
+    [
+      "Axify",
+      "Npm",
+      "https://github.com/SpanyDev/axify#install"
+    ],
+    [
+      "Repos",
+      "Git",
+      "https://github.com/SpanyDev?tab=repositories"
+    ]
+  ]
+}
