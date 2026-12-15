@@ -13,5 +13,5 @@ g.noise{animation-name:noise;opacity:0}@keyframes noise{0%,5%{opacity:.85}10%,10
 @keyframes glow{0%,96%,100%{opacity:0}4%,91%{opacity:1}12%,20%{filter:none}16%{filter:brightness(1.5)}}
 }
 </style>
-<rect x="1" y="1" width="1278" height="88" rx="26" fill="#FBF3EC" stroke="#EAD3CC" stroke-width="2"/>
-<rect x="38" y="36" width="16" height="16" rx="4" fill="#9A0B10"/><text x="70" y="54" font-size="28" fill="#1E0B0C" text-anchor="start">Axify examples</text><text x="1236" y="53" font-size="22" fill="#7A5E5A" text-anchor="end">PNG previews</text></svg>
+<rect x="1" y="1" width="1278" height="88" rx="26" fill="#FAF7FF" stroke="#DCCEF4" stroke-width="2"/>
+<rect x="38" y="36" width="16" height="16" rx="4" fill="#6226B6"/><text x="70" y="54" font-size="28" fill="#211333" text-anchor="start">Axify examples</text><text x="1236" y="53" font-size="22" fill="#695783" text-anchor="end">PNG previews</text></svg>
