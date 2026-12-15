@@ -5,35 +5,39 @@
   "location": "Türkiye",
   "log": [
     [
+      "2026-12-16",
+      "Turn my GitHub activity into pixel art"
+    ],
+    [
       "2026-08-22",
-      "Build Axify for Node.js canvas cards"
+      "Ship Axify for Node.js canvas cards"
     ],
     [
       "2026-06-27",
       "Explore Python and software architecture"
     ],
     [
-      "2026-06-27",
-      "Build web apps with JavaScript and TypeScript"
+      "2022-08-05",
+      "Join GitHub as SpanyDev"
     ]
   ],
   "stack": [
-    "JavaScript",
-    "TypeScript",
     "Node.js",
-    "Discord",
+    "Discord.js",
     "React",
     "Next.js",
     "Tailwind CSS",
     "Express",
-    "Python",
     "MongoDB",
     "PostgreSQL",
     "Docker",
     "Git",
     "GitHub",
+    "VS Code",
     "npm",
-    "HTML5"
+    "Canvas",
+    "Sharp",
+    "Actions"
   ],
   "projects": [
     [
@@ -47,7 +51,7 @@
     [
       "SpanyDev",
       "Animated GitHub profile",
-      "Daily stats and pixel art drawn with SVG.",
+      "Contribution graphs and animated SVG cards.",
       "JavaScript",
       "SVG",
       "Actions"
@@ -73,6 +77,38 @@
       "Repos",
       "Git",
       "https://github.com/SpanyDev?tab=repositories"
+    ]
+  ],
+  "languages": [
+    "JavaScript",
+    "TypeScript",
+    "Python",
+    "SQL",
+    "HTML5",
+    "CSS",
+    "SVG",
+    "Markdown"
+  ],
+  "examples": [
+    [
+      "welcome",
+      "Welcome",
+      "Greet new members with a custom image."
+    ],
+    [
+      "level-up",
+      "Level up",
+      "Celebrate a member reaching a new level."
+    ],
+    [
+      "leaderboard",
+      "Leaderboard",
+      "Show the top members on a ranked board."
+    ],
+    [
+      "stats",
+      "Server stats",
+      "Summarize server activity in one image."
     ]
   ]
 }

@@ -21,7 +21,15 @@ for(const mode of ['dark','light']){
  const txt=(x,y,s,size=24,color=ink,anchor='start')=>`<text x="${x}" y="${y}" font-size="${size}" fill="${color}" text-anchor="${anchor}">${esc(s)}</text>`
  const motion=(body,delay=0,kind='pop')=>`<g class="${kind}" style="animation-delay:${delay.toFixed(2)}s">${body}</g>`
  const title=s=>box(38,36,16,16,red)+txt(70,54,s,28)
- const icon=(slug,x,y,size)=>`<path transform="translate(${x} ${y}) scale(${size/24})" fill="${red}" d="${icons['si'+slug].path}"/>`
+ const strokes={
+   Sql:'M3 5C3 1 21 1 21 5S3 9 3 5V19C3 23 21 23 21 19V5M3 12C3 16 21 16 21 12',
+   Svg:'M3 16L12 4L21 16ZM2 15H5V18H2ZM19 15H22V18H19ZM10 2H14V6H10Z',
+   Vscode:'M3 7L6 5L17 14V3L22 5V19L17 21L6 12L3 10ZM3 17L17 3M3 17L6 19L17 10',
+   Canvas:'M2 4H22V20H2ZM2 18L9 11L14 16L17 13L22 18M16 8A1 1 0 1 0 18 8A1 1 0 1 0 16 8',
+   Sharp:'M8 2L5 22M19 2L16 22M2 8H22M2 16H22',
+   Actions:'M2 2H12V12H2ZM6 5L9 7L6 9ZM7 12V18H13M13 14H22V22H13ZM15 18L17 20L20 16'
+ }
+ const icon=(slug,x,y,size)=>strokes[slug]?`<path transform="translate(${x} ${y}) scale(${size/24})" fill="none" stroke="${red}" stroke-width="1.7" stroke-linejoin="round" d="${strokes[slug]}"/>`:`<path transform="translate(${x} ${y}) scale(${size/24})" fill="${red}" d="${icons['si'+slug].path}"/>`
  const out='cards/'+mode
  fs.mkdirSync(out,{recursive:true})
  let md='',html=''
@@ -57,16 +65,18 @@ ${body}</svg>`
    const sq=color=>box(461+x*26,104+y*26,22,22,color,5)
    return sq(p[0])+motion(sq(p[(x*7+y*11+x*y)%4]),x*.035,'noise')+(on?motion(sq(red),.35+x*.04,'glow'):'')
  }))
- await card('header',420,eye+name+txt(462,75,'@'+c.login,26,red)+txt(462,345,c.role,32)+txt(1212,345,c.location,25,dim,'end'),c.name+' · '+c.role+' · '+c.location)
+ await card('header',420,eye+name+txt(462,75,'@'+c.login,26,red)+txt(1212,75,d.followers+' followers',22,dim,'end')+txt(462,345,c.role,32)+txt(1212,345,c.location,25,dim,'end'),c.name+' · '+c.role+' · '+c.location)
  await card('about',108+c.log.length*57,title('git log --graph')+c.log.map(([date,msg],i)=>{
    const y=109+i*57
    return motion((i?box(45,y-64,4,57,p[2]):'')+box(38,y-16,18,18,red,6)+txt(83,y,createHash('sha1').update(msg).digest('hex').slice(0,7),23,red)+txt(210,y,msg,24)+(!i?txt(823,y,'(HEAD -> main)',21,red):'')+txt(1235,y,date,22,dim,'end'),i*.32,'drop')
  }).join(''),'About Burak · '+c.log.map(l=>l[1]).join(' · '))
- await card('stack',80+Math.ceil(c.stack.length/8)*150,title('Tech stack')+c.stack.map((s,i)=>{
+ for(const [id,label,items] of [['skills','Languages & markup',c.languages],['stack','Frameworks & tools',c.stack]]){
+ await card(id,80+Math.ceil(items.length/8)*150,title(label)+items.map((s,i)=>{
    const x=36+i%8*152,y=81+Math.floor(i/8)*150
    const slug=s[0].toUpperCase()+s.slice(1).toLowerCase().replace('.','dot').replace(' ','')
    return motion(box(x,y,138,133,p[0],15)+icon(slug,x+43,y+22,52)+txt(x+69,y+109,s,s.length>10?17:19,ink,'middle'),i*.08,'flip')
- }).join(''),c.stack.join(', '))
+ }).join(''),items.join(', '))
+ }
 
  const labels=['Commits','PRs','Issues','Stars','Repos']
  await card('stats',412,title('GitHub stats')+d.stats.map((v,i)=>{
@@ -75,7 +85,7 @@ ${body}</svg>`
  }).join('')+txt(315,390,'Activity · past year   /   Stars & repos · total',17,dim,'middle'),labels.map((l,i)=>l+' '+d.stats[i]).join(', '),49)
  const colors=[red,p[3],p[2],dim,ink]
  const cells=d.langs.flatMap(([,v],i)=>Array(v).fill(colors[i%5]))
- await card('languages',412,title('Languages')+repeat(100,i=>motion(box(38+i%10*28,94+Math.floor(i/10)*28,24,24,cells[i]||p[0]),i*.015))+d.langs.slice(0,5).map(([s,v],i)=>box(350,117+i*48,16,16,colors[i])+txt(380,133+i*48,s,21)+txt(594,133+i*48,v+'%',21,red,'end')).join('')+txt(350,360,'1 square = 1%',20,dim),d.langs.map(([s,v])=>s+' '+v+'%').join(', '),49)
+ await card('languages',412,title('Public code by language')+repeat(100,i=>motion(box(38+i%10*28,94+Math.floor(i/10)*28,24,24,cells[i]||p[0]),i*.015))+d.langs.slice(0,5).map(([s,v],i)=>box(350,117+i*48,16,16,colors[i])+txt(380,133+i*48,s,21)+txt(594,133+i*48,v+'%',21,red,'end')).join('')+txt(350,360,'1 square = 1%',20,dim),d.langs.map(([s,v])=>s+' '+v+'%').join(', '),49)
  const dates=a=>a.length?a[0].date.slice(5)+' / '+a.at(-1).date.slice(5):'—'
  const graph=d.days.map((day,i)=>{
    const x=38+Math.floor((i+d.days[0].weekday)/7)*16,y=125+day.weekday*16
@@ -87,6 +97,15 @@ ${body}</svg>`
  await card('projects',90,title('Selected projects')+txt(1236,53,'~/'+c.login,22,dim,'end'),'Selected projects')
  for(const [repo,heading,desc,lang,...tags] of c.projects){
    await card('repo-'+repo,238,motion(icon('Github',34,31,35)+txt(86,60,repo,32)+txt(595,60,'↗',32,red,'end'),0,'drop')+txt(34,111,heading,25)+txt(34,149,desc,19,dim)+box(35,191,15,15,'#f1c40f',8)+txt(63,206,lang,20)+tags.map((t,i)=>motion(box(310+145*i,178,137,40,p[0],10)+txt(378+145*i,205,t,19,red,'middle'),.25+i*.2)).join(''),repo+' · '+heading,49,'https://github.com/'+c.login+'/'+repo)
+ }
+ await card('gallery',90,title('Axify examples')+txt(1236,53,'PNG previews',22,dim,'end'),'Axify example gallery')
+ for(const [id,label,description] of c.examples){
+   const glyphs={
+     welcome:[0,31,17,27,21,17,31], 'level-up':[4,14,31,4,4,4,4],
+     leaderboard:[0,4,4,20,20,21,21], stats:[0,1,3,6,12,24,31]
+   }
+   const mark=repeat(35,i=>motion(box(35+i%5*13,31+Math.floor(i/5)*13,10,10,glyphs[id][Math.floor(i/5)]&(16>>(i%5))?red:p[0],2),i*.025))
+   await card('example-'+id,154,mark+txt(133,65,label,30)+txt(588,65,'↗',30,red,'end')+txt(133,107,description,18,dim),label+' · '+description,49,'https://github.com/'+c.login+'/axify/blob/main/assets/previews/'+id+'.png')
  }
  for(const [label,slug,url] of c.links){
    await card('link-'+label,96,motion(icon(slug,68,30,36)+txt(124,57,label,25),.15,'flip'),label,23,url)
