@@ -98,15 +98,6 @@ ${body}</svg>`
  for(const [repo,heading,desc,lang,...tags] of c.projects){
    await card('repo-'+repo,238,motion(icon('Github',34,31,35)+txt(86,60,repo,32)+txt(595,60,'↗',32,accent,'end'),0,'drop')+txt(34,111,heading,25)+txt(34,149,desc,19,dim)+box(35,191,15,15,'#f1c40f',8)+txt(63,206,lang,20)+tags.map((t,i)=>motion(box(310+145*i,178,137,40,p[0],10)+txt(378+145*i,205,t,19,accent,'middle'),.25+i*.2)).join(''),repo+' · '+heading,49,'https://github.com/'+c.login+'/'+repo)
  }
- await card('gallery',90,title('Axify examples')+txt(1236,53,'PNG previews',22,dim,'end'),'Axify example gallery')
- for(const [id,label,description] of c.examples){
-   const glyphs={
-     welcome:[0,31,17,27,21,17,31], 'level-up':[4,14,31,4,4,4,4],
-     leaderboard:[0,4,4,20,20,21,21], stats:[0,1,3,6,12,24,31]
-   }
-   const mark=repeat(35,i=>motion(box(35+i%5*13,31+Math.floor(i/5)*13,10,10,glyphs[id][Math.floor(i/5)]&(16>>(i%5))?accent:p[0],2),i*.025))
-   await card('example-'+id,154,mark+txt(133,65,label,30)+txt(588,65,'↗',30,accent,'end')+txt(133,107,description,18,dim),label+' · '+description,49,'https://github.com/'+c.login+'/axify/blob/main/assets/previews/'+id+'.png')
- }
  for(const [label,slug,url] of c.links){
    await card('link-'+label,96,motion(icon(slug,68,30,36)+txt(124,57,label,25),.15,'flip'),label,23,url)
  }

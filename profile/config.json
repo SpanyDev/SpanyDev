@@ -6,11 +6,11 @@
   "log": [
     [
       "2026-12-16",
-      "Turn my GitHub activity into pixel art"
+      "Open-source Mobile Streamdeck for iPhone"
     ],
     [
-      "2026-08-22",
-      "Ship Axify for Node.js canvas cards"
+      "2026-12-16",
+      "Turn my GitHub activity into pixel art"
     ],
     [
       "2026-06-27",
@@ -41,12 +41,12 @@
   ],
   "projects": [
     [
-      "axify",
-      "PNG cards for Node.js",
-      "Welcome images, console logs and update alerts.",
+      "mobile-streamdeck",
+      "iPhone stream deck",
+      "Control OBS, Windows audio, Spotify and Kick.",
       "JavaScript",
-      "Canvas",
-      "npm"
+      "OBS",
+      "Windows"
     ],
     [
       "SpanyDev",
@@ -69,9 +69,9 @@
       "mailto:spanyries@gmail.com"
     ],
     [
-      "Axify",
-      "Npm",
-      "https://github.com/SpanyDev/axify#install"
+      "Streamdeck",
+      "Obsstudio",
+      "https://github.com/SpanyDev/mobile-streamdeck"
     ],
     [
       "Repos",
@@ -88,27 +88,5 @@
     "CSS",
     "SVG",
     "Markdown"
-  ],
-  "examples": [
-    [
-      "welcome",
-      "Welcome",
-      "Greet new members with a custom image."
-    ],
-    [
-      "level-up",
-      "Level up",
-      "Celebrate a member reaching a new level."
-    ],
-    [
-      "leaderboard",
-      "Leaderboard",
-      "Show the top members on a ranked board."
-    ],
-    [
-      "stats",
-      "Server stats",
-      "Summarize server activity in one image."
-    ]
   ]
 }
